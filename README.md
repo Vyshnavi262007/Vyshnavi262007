@@ -1,19 +1,19 @@
-# Hi there 👋 I'm Vyshnavi Ponapati
+# Hi there I'm Vyshnavi Ponapati
 
-🎓 B.Tech Computer Science Engineering Student  
-💻 Python Developer | AI & Machine Learning Enthusiast  
-🌱 Currently Learning Data Structures & Algorithms, DevOps, and Machine Learning  
-🚀 Open to Internships and Freelance Opportunities
+B.Tech Computer Science Engineering Student  
+Python Developer | AI & Machine Learning Enthusiast  
+Currently Learning Data Structures & Algorithms, DevOps, and Machine Learning  
+Open to Internships and Freelance Opportunities
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 B.Tech CSE Student
-- 🤖 Interested in AI, Machine Learning, and Data Science
-- 💻 Passionate about Python and Web Development
-- 📚 Learning DSA, DevOps, and Cloud
-- 🎯 Goal: Become an AI Engineer and Software Developer
+- B.Tech CSE Student
+- Interested in AI, Machine Learning, and Data Science
+- Passionate about Python and Web Development
+- Learning DSA, DevOps, and Cloud
+- Goal: Become an AI Engineer and Software Developer
 
 ---
 
@@ -46,23 +46,23 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 📄 Resume Screening AI
+###Resume Screening AI
 AI system that ranks resumes based on job descriptions.
 
-### 🛒 React Shopping Website
+### React Shopping Website
 Frontend shopping application built using React.
 
-### 🐍 Python Automation
+### Python Automation
 Collection of useful Python scripts.
 
-### 🚓 Crime Analytics AI
+### Crime Analytics AI
 Analytics platform for crime data using Machine Learning.
 
 ---
 
-## 📈 Currently Learning
+## Currently Learning
 
 - Data Structures & Algorithms
 - Machine Learning
@@ -74,20 +74,20 @@ Analytics platform for crime data using Machine Learning.
 
 ---
 
-## 🌐 Portfolio
+## Portfolio
 
 🔗 https://incredible-semifreddo-d1392b.netlify.app/
 
 ---
 
-## 📫 Connect with Me
+## Connect with Me
 
-📧 Email: vyshnaviponapati@gmail.com
+Email: vyshnaviponapati@gmail.com
 
-💼 LinkedIn:
+LinkedIn:
 https://www.linkedin.com/in/vyshnavi-ponapati-545901320/
 
-🐙 GitHub:
+GitHub:
 https://github.com/Vyshnavi262007
 
 ---
