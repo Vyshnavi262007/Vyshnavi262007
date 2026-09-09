@@ -17,7 +17,7 @@ Open to Internships and Freelance Opportunities
 
 ---
 
-## 🛠️ Skills
+## Skills
 
 ### Programming Languages
 - Python
