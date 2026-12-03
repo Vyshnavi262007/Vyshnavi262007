@@ -1,4 +1,11 @@
-# Hi there I'm Vyshnavi Ponapati
+# Hi there I'm Ponapati Vyshnavi
+
+# PONAPATI VYSHNAVI
+**Computer Science and Engineering Undergraduate**
+
++91-7032007980 | vyshnaviponapati@gmail.com
+
+[GitHub](https://github.com/Vyshnavi262007) | [LinkedIn](https://www.linkedin.com/in/vyshnavi-ponapati-545901320/) | [LeetCode](https://leetcode.com/u/Vyshnavi_ponapati/) | [HackerRank](https://www.hackerrank.com/profile/vponapatiBTECH24)
 
 B.Tech Computer Science Engineering Student  
 Python Developer | AI & Machine Learning Enthusiast  
