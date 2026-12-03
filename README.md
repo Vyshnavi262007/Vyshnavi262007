@@ -1,102 +1,204 @@
-# Hi there I'm Ponapati Vyshnavi
-
 # PONAPATI VYSHNAVI
-**Computer Science and Engineering Undergraduate**
 
-+91-7032007980 | vyshnaviponapati@gmail.com
+### Computer Science & Engineering Undergraduate | AI/ML Enthusiast | Python Developer
 
-[GitHub](https://github.com/Vyshnavi262007) | [LinkedIn](https://www.linkedin.com/in/vyshnavi-ponapati-545901320/) | [LeetCode](https://leetcode.com/u/Vyshnavi_ponapati/) | [HackerRank](https://www.hackerrank.com/profile/vponapatiBTECH24)
-
-B.Tech Computer Science Engineering Student  
-Python Developer | AI & Machine Learning Enthusiast  
-Currently Learning Data Structures & Algorithms, DevOps, and Machine Learning  
-Open to Internships and Freelance Opportunities
+Computer Science undergraduate passionate about Artificial Intelligence, Machine Learning, and software development. Interested in building intelligent applications, exploring emerging technologies, and developing practical solutions through programming.
 
 ---
 
 ## About Me
 
-- B.Tech CSE Student
-- Interested in AI, Machine Learning, and Data Science
-- Passionate about Python and Web Development
-- Learning DSA, DevOps, and Cloud
-- Goal: Become an AI Engineer and Software Developer
+- Pursuing B.Tech in Computer Science and Engineering at Alliance University.
+- Interested in Artificial Intelligence, Machine Learning, and Deep Learning.
+- Passionate about Python development and full-stack application development.
+- Exploring Cloud Computing, DevOps, and scalable software solutions.
+- Interested in combining AI technologies with real-world applications.
+- Aspiring to become an AI/ML Engineer.
+- Open to internships, technical collaborations, and learning opportunities.
 
 ---
 
-## Skills
+## Technical Skills
 
-### Programming Languages
-- Python
+**Programming Languages**
 - C
 - C++
+- Python
 - Java
+- SQL
+
+**Frontend Development**
+- HTML5
+- CSS3
 - JavaScript
+- React.js
+- TypeScript
+- Tailwind CSS
 
-### Web Development
-- HTML
-- CSS
-- React
+**Backend Development**
+- Python
+- Django
+- Django REST Framework
+- FastAPI
+- Flask
+- Node.js
 
-### AI & Machine Learning
+**AI & Machine Learning**
+- Machine Learning
+- Deep Learning
+- Scikit-learn
+- TensorFlow
 - NumPy
 - Pandas
-- Scikit-learn
-- Machine Learning
+- OpenCV
 
-### Tools
+**Databases**
+- MySQL
+- PostgreSQL
+- SQLite
+
+**DevOps & Development Tools**
 - Git
 - GitHub
-- VS Code
+- Docker
+- Jenkins
 - Jupyter Notebook
+- VS Code
 - Google Colab
 
 ---
 
 ## Featured Projects
 
-###Resume Screening AI
-AI system that ranks resumes based on job descriptions.
+### 1. Cyber Threat Hunter
+**AI-Driven Cyber Threat Hunting for Hybrid Cloud Environments**
 
-### React Shopping Website
-Frontend shopping application built using React.
+Developing a dataset-based cybersecurity prototype focused on identifying anomalous network traffic and analyzing potential cyber threats.
 
-### Python Automation
-Collection of useful Python scripts.
+Key Components:
+- Network Traffic Analysis
+- Anomaly Detection
+- Attack Pattern Analysis
+- Threat Intelligence
+- Risk Assessment
+- Investigation and Response
 
-### Crime Analytics AI
-Analytics platform for crime data using Machine Learning.
+**Technologies:** Python, Django REST Framework, React.js, Vite, CICIDS2017
+
+### 2. RecoverIQ
+**AI-Powered Revenue Recovery Agent**
+
+An AI-driven fintech application designed to predict payment recovery probabilities and evaluate alternative recovery strategies.
+
+Key Components:
+- Machine Learning-based recovery prediction.
+- Random Forest classification model.
+- Agent-based recovery workflows.
+- Safety guardrails and controlled payment simulations.
+- Analytics dashboards and audit trails.
+
+**Technologies:** Python, Scikit-learn, FastAPI, React.js, Vite, Tailwind CSS, SQLite, Pandas, NumPy
+
+### 3. MediCare AI
+**Smart Multilingual Healthcare Assistant**
+
+A full-stack AI-powered healthcare platform designed to assist users through healthcare-related features.
+
+Key Features:
+- Symptom analysis.
+- Medical report summarization.
+- AI health assistance.
+- Hospital recommendations.
+- Appointment management.
+
+**Technologies:** React.js, TypeScript, Tailwind CSS, Python, FastAPI, Scikit-learn, PostgreSQL, JWT
+
+### 4. Jackie Jeans
+**Smart Fit Onboarding Experience**
+
+A web-based onboarding experience for Jackie Jeans, designed to guide customers through a personalized denim shopping journey.
+
+**Live Demo:** https://jackie-jeans-onboarding-dusky.vercel.app/
 
 ---
 
-## Currently Learning
+## Experience
 
-- Data Structures & Algorithms
-- Machine Learning
-- Deep Learning
-- DevOps
-- AWS
-- Docker
-- Jenkins
+**AI & Sustainability Intern – AICTE–IBM SkillsBuild**
+December 2025 – January 2026
+
+- Completed a six-week internship focused on Artificial Intelligence and Sustainability.
+
+**Intern – Alliance Arohana (E-CELL)**
+July 2025 – December 2025
+
+---
+
+## Education
+
+**Bachelor of Technology – Computer Science and Engineering**
+
+Alliance University, Bengaluru  
+2024 – 2028
+
+CGPA: 9.5/10
+
+**Class XII – PUC**
+
+Sri Chaitanya Junior College, Kurnool  
+Percentage: 97.2%
+
+**Class X – SSC**
+
+Anantha Vidyanikethan School, Anantapur  
+Percentage: 89%
+
+---
+
+## Certifications
+
+- C for Everyone: Programming Fundamentals – Coursera.
+- AI for Everyone – DeepLearning.AI.
+- Generative AI – Tata Forage.
+- Oracle AI Badge Certification.
+- Data Structures and Algorithm Design – NPTEL.
+- Database Management Systems – NPTEL.
+- Oracle Java Professional Certification.
+
+---
+
+## Achievements & Leadership
+
+- Technical Lead – Future Tech & GenAI Special Interest Group, Alliance University.
+- Google Student Ambassador – 2026.
+- Ranked among the Top 10 students on Edwisely App, Alliance University.
+- Smart India Hackathon Participant – Alliance University (2025).
+- Adobe India Hackathon Participant (2025).
+- Solved 100+ problems on HackerRank.
+- Solved 70+ problems on LeetCode.
+- Hosted a Quantum Computing event at Alliance University (2026).
+
+---
+
+## Coding Profiles
+
+- GitHub: https://github.com/Vyshnavi262007
+- LeetCode: https://leetcode.com/u/Vyshnavi_ponapati/
+- HackerRank: https://www.hackerrank.com/profile/vponapatiBTECH24
 
 ---
 
 ## Portfolio
 
-🔗 https://incredible-semifreddo-d1392b.netlify.app/
+**Explore my portfolio:**  
+https://incredible-semifreddo-d1392b.netlify.app/
 
 ---
 
-## Connect with Me
+## Connect With Me
 
-Email: vyshnaviponapati@gmail.com
+- Email: vyshnaviponapati@gmail.com
+- LinkedIn: https://www.linkedin.com/in/vyshnavi-ponapati-545901320/
+- GitHub: https://github.com/Vyshnavi262007
 
-LinkedIn:
-https://www.linkedin.com/in/vyshnavi-ponapati-545901320/
-
-GitHub:
-https://github.com/Vyshnavi262007
-
----
-
-⭐ Thanks for visiting my profile!
+I am always interested in learning new technologies, building meaningful projects, and collaborating on innovative ideas.
